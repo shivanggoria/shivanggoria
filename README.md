@@ -18,4 +18,5 @@ I like to keep building things on the side. A few of them are below.
 
 - Website: [shivanggoria.github.io](https://shivanggoria.github.io/)
 - dev.to: [shivang_goria](https://dev.to/shivang_goria)
+- Hugging Face: [shivanggoria](https://huggingface.co/shivanggoria)
 <!-- - LinkedIn: to be added -->
