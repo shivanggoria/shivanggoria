@@ -1,6 +1,6 @@
 # Shivang Goria
 
-PGDM student at XLRI (2027 batch). Before that, I spent two years as a data scientist at Deloitte.
+PGDM student at XLRI (2027 batch). I spent my MBA summer internship at Monitor Deloitte as a strategy intern, and before the MBA I worked for two years as a data scientist at Deloitte.
 
 I like to keep building things on the side. A few of them are below.
 
