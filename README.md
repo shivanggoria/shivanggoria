@@ -2,7 +2,7 @@
 
 PGDM student at XLRI (2027 batch). Before that, I spent two years as a data scientist at Deloitte.
 
-I like to keep building things, mostly where privacy, security and data meet everyday hardware.
+I like to keep building things on the side. A few of them are below.
 
 ## Projects
 
