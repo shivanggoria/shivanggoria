@@ -13,6 +13,7 @@ I like to keep building things on the side. A few of them are below.
 ## Writing
 
 - [My Offline AI Coding Agent Got 7× Slower the Longer It Worked. Here's What Fixed It.](https://shivanggoria.github.io/local-ai-coding-agent-laptop/) (also on [dev.to](https://dev.to/shivang_goria/my-offline-ai-coding-agent-got-7x-slower-the-longer-it-worked-heres-what-fixed-it-3jck))
+- Raw data for it: [benchmark results on Hugging Face](https://huggingface.co/datasets/shivanggoria/local-ai-coding-agent-laptop-benchmarks)
 
 ## Elsewhere
 
